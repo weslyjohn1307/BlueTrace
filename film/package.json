@@ -10,7 +10,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@remotion/cli": "4.0.540",
+    "@remotion/cli": "4.0.549",
     "@types/three": "^0.187.0",
     "@zakisheriff/liquid-glass": "^0.3.20",
     "react": "^19.1.0",
